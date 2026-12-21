@@ -12,7 +12,7 @@ I build the systems businesses run on every day: orders, stock, distribution, pa
 
 - **Now:** Software Engineer at SIZA International, working mainly in .NET, SQL Server and PHP
 - **Also:** Founder of [Maqboolians](https://maqboolians.com), an IT company with its own point-of-sale product
-- **Next:** MSc Artificial Intelligence at Queen's University Belfast
+- **Next:** MSc Data Science and Artificial Intelligence at Queen's University Belfast
 
 ## Projects
 
