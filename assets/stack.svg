@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 284" role="img" aria-labelledby="t d">
+  <title id="t">Tech stack</title>
+  <desc id="d">Back end: C#, .NET, ASP.NET Core, MVC, EF Core, LINQ. Data: SQL Server, T-SQL, SSRS, MySQL, MS Access. Front end: JavaScript, Angular, jQuery, Bootstrap. Also: PHP, ASP Classic, Web Forms, WordPress, IIS.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    .muted { fill: #8C9AC0; }
+    .amber { fill: #F8B93C; }
+    .white { fill: #F4F7FF; }
+    .chip { fill: #0D1738; stroke: #2A3A6E; stroke-width: 1.5; animation: light 8.0s infinite; }
+    @keyframes light { 0%, 12%, 100% { stroke: #2A3A6E } 4% { stroke: #4CC3FF } }
+    @media (prefers-reduced-motion: reduce) { .chip { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1230"/>
+      <stop offset="1" stop-color="#101C46"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="838" height="282" rx="14" fill="url(#bg)" stroke="#2A3A6E" stroke-width="1.5"/>
+  <path d="M1 41 H839" stroke="#2A3A6E"/>
+  <circle cx="24" cy="21" r="6" fill="#FF5F57"/>
+  <circle cx="44" cy="21" r="6" fill="#FEBC2E"/>
+  <circle cx="64" cy="21" r="6" fill="#28C840"/>
+  <text x="88" y="26" font-size="14" class="muted">umair4live: ~/stack</text>
+  <text x="36" y="97" font-size="15" class="amber">Back end</text>
+  <rect x="150" y="75" width="44" height="34" rx="8" class="chip" style="animation-delay:0.0s"/>
+  <text x="172" y="97" font-size="15" text-anchor="middle" class="white">C#</text>
+  <rect x="204" y="75" width="63" height="34" rx="8" class="chip" style="animation-delay:0.4s"/>
+  <text x="235.5" y="97" font-size="15" text-anchor="middle" class="white">.NET</text>
+  <rect x="277" y="75" width="136" height="34" rx="8" class="chip" style="animation-delay:0.8s"/>
+  <text x="345" y="97" font-size="15" text-anchor="middle" class="white">ASP.NET Core</text>
+  <rect x="423" y="75" width="54" height="34" rx="8" class="chip" style="animation-delay:1.2s"/>
+  <text x="450" y="97" font-size="15" text-anchor="middle" class="white">MVC</text>
+  <rect x="487" y="75" width="90" height="34" rx="8" class="chip" style="animation-delay:1.6s"/>
+  <text x="532" y="97" font-size="15" text-anchor="middle" class="white">EF Core</text>
+  <rect x="587" y="75" width="63" height="34" rx="8" class="chip" style="animation-delay:2.0s"/>
+  <text x="618.5" y="97" font-size="15" text-anchor="middle" class="white">LINQ</text>
+  <text x="36" y="147" font-size="15" class="amber">Data</text>
+  <rect x="150" y="125" width="118" height="34" rx="8" class="chip" style="animation-delay:2.4s"/>
+  <text x="209" y="147" font-size="15" text-anchor="middle" class="white">SQL Server</text>
+  <rect x="278" y="125" width="72" height="34" rx="8" class="chip" style="animation-delay:2.8s"/>
+  <text x="314" y="147" font-size="15" text-anchor="middle" class="white">T-SQL</text>
+  <rect x="360" y="125" width="63" height="34" rx="8" class="chip" style="animation-delay:3.2s"/>
+  <text x="391.5" y="147" font-size="15" text-anchor="middle" class="white">SSRS</text>
+  <rect x="433" y="125" width="72" height="34" rx="8" class="chip" style="animation-delay:3.6s"/>
+  <text x="469" y="147" font-size="15" text-anchor="middle" class="white">MySQL</text>
+  <rect x="515" y="125" width="109" height="34" rx="8" class="chip" style="animation-delay:4.0s"/>
+  <text x="569.5" y="147" font-size="15" text-anchor="middle" class="white">MS Access</text>
+  <text x="36" y="197" font-size="15" class="amber">Front end</text>
+  <rect x="150" y="175" width="118" height="34" rx="8" class="chip" style="animation-delay:4.4s"/>
+  <text x="209" y="197" font-size="15" text-anchor="middle" class="white">JavaScript</text>
+  <rect x="278" y="175" width="90" height="34" rx="8" class="chip" style="animation-delay:4.8s"/>
+  <text x="323" y="197" font-size="15" text-anchor="middle" class="white">Angular</text>
+  <rect x="378" y="175" width="81" height="34" rx="8" class="chip" style="animation-delay:5.2s"/>
+  <text x="418.5" y="197" font-size="15" text-anchor="middle" class="white">jQuery</text>
+  <rect x="469" y="175" width="109" height="34" rx="8" class="chip" style="animation-delay:5.6s"/>
+  <text x="523.5" y="197" font-size="15" text-anchor="middle" class="white">Bootstrap</text>
+  <text x="36" y="247" font-size="15" class="amber">Also</text>
+  <rect x="150" y="225" width="54" height="34" rx="8" class="chip" style="animation-delay:6.0s"/>
+  <text x="177" y="247" font-size="15" text-anchor="middle" class="white">PHP</text>
+  <rect x="214" y="225" width="127" height="34" rx="8" class="chip" style="animation-delay:6.4s"/>
+  <text x="277.5" y="247" font-size="15" text-anchor="middle" class="white">ASP Classic</text>
+  <rect x="351" y="225" width="109" height="34" rx="8" class="chip" style="animation-delay:6.8s"/>
+  <text x="405.5" y="247" font-size="15" text-anchor="middle" class="white">Web Forms</text>
+  <rect x="470" y="225" width="109" height="34" rx="8" class="chip" style="animation-delay:7.2s"/>
+  <text x="524.5" y="247" font-size="15" text-anchor="middle" class="white">WordPress</text>
+  <rect x="589" y="225" width="54" height="34" rx="8" class="chip" style="animation-delay:7.6s"/>
+  <text x="616" y="247" font-size="15" text-anchor="middle" class="white">IIS</text>
+</svg>
