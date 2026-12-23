@@ -9,7 +9,7 @@
 
 I build the systems businesses run on every day: orders, stock, distribution, payroll and reporting.
 
-- **Now:** Software Engineer at SIZA International, working mainly in .NET, SQL Server and PHP
+- **Until December 2026:** Software Engineer at SIZA International, working mainly in .NET, SQL Server and PHP
 - **Next:** MSc Data Science and Artificial Intelligence at Queen's University Belfast
 
 ## Projects
